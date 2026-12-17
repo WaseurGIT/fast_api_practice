@@ -12,3 +12,5 @@ to connect postgre sql and fast api
 to install sqlalchemy orm
 --> pip install sqlalchemy
 --> uv add sqlalchemy
+
+pip install python-dotenv
