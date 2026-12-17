@@ -1,0 +1,14 @@
+to activate the env
+--> source .venv/Scripts/activate
+
+to start the surver, run this command in git bash
+--> uv run fastapi dev
+
+to connect postgre sql and fast api
+--> pip install psycopg2
+--> pip install psycopg2-binary
+--> python -m pip install psycopg2-binary
+
+to install sqlalchemy orm
+--> pip install sqlalchemy
+--> uv add sqlalchemy
